@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.navbar{
+  margin: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: rgb(20, 20, 20);
+    border-radius: 50px;
+    
+}
+
+.navbar .nav-header{
+     color: aqua;
+     text-decoration: none;
+     font-size: 20px;
+     position: relative;
+     left: 20px;
+     animation: blink 2s ease-in-out infinite;
+      text-shadow: 0px 0px 10px cyan,
+                 0px 0px 20px cyan,
+                 0px 0px 40px cyan,
+                 0px 0px 80px cyan;
+   
+ 
+}
+  @keyframes blink {
+    0%,100% { opacity: 1; } 50% { opacity: 0.4; }
+  }
+
+
+@media(min-width:600px){
+
+.navbar .nav-items{
+    position: absolute;
+    right: 50px;
+    top: 28px;
+}
+.navbar .nav-items ul li{
+    display: inline;
+    margin-right: 30px;
+     border-bottom: 1px solid rgb(171, 246, 246 );
+     
+   
+
+}
+.navbar .nav-items ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 15px;
+ 
+  
+}
+.navbar .nav-items ul li a:hover{
+    color: aqua;
+    animation: blink 2s ease-in-out infinite;
+    transition: 0.5s;
+     text-shadow: 0px 0px 10px cyan,
+                 0px 0px 20px cyan,
+                 0px 0px 40px cyan,
+                 0px 0px 80px cyan;
+}
+.nav-btn{
+    display: none;
+}
+}
+
+       /*      side navbar      */
+@media(max-width:600px){
+.navbar .nav-items ul li{
+    list-style-type: none;
+    padding: 15px;
+    margin-top: 15px;
+    border-bottom: 1px solid rgb(171, 246, 246);
+
+}
+.navbar .nav-items ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 15px;
+ 
+  
+}
+.navbar .nav-items ul li a:hover{
+     animation: blink 2s ease-in-out infinite;
+    color: aqua;
+    transition: 0.5s;
+     text-shadow: 0px 0px 10px cyan,
+                 0px 0px 20px cyan,
+                 0px 0px 40px cyan,
+                 0px 0px 80px cyan;
+}
+.nav-btn{
+    border: none;
+    background: none;
+    border: 1px solid rgb(171, 246, 246 );
+    border-radius: 10px;
+    padding: 10px;
+    position: absolute;
+    right: 30px;
+    top: 25px;
+    cursor: pointer;
+    
+
+}
+.nav-btn span{
+    display: block;
+    width: 20px;
+    border-top: 1px solid rgb(171, 246, 246 );
+}
+.nav-btn span:not(:last-child){
+    margin-bottom: 5px;
+}
+.hide{
+    display: none;
+}
+}
+
+
+

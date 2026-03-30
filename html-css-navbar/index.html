@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div  class="navbar">
+        <a href="#" class="nav-header">Max</a>
+        <button class="nav-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-items hide">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Prodect</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </div>
+    </div>
+    <script>
+        document.querySelector(".nav-btn").onclick=function(){
+            document.querySelector(".nav-items").classList.toggle("hide");
+        }
+    </script>
+</body>
+</html>
